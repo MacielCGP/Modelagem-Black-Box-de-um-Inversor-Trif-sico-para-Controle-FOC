@@ -1,0 +1,1 @@
+# Modelagem-Black-Box-de-um-Inversor-Trif-sico-para-Controle-FOC
